@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   actionlint:
-    uses: kitsuyui/gh-actions-workflows/.github/workflows/actionlint.yml@227436e0e71af44b300e63b4bdab1d388a29ee54 # main
+    uses: kitsuyui/gh-actions-workflows/.github/workflows/actionlint.yml@255b10f5d341e3292a4ee5ddfab4fc19500b198f # main
   test:
     runs-on: ubuntu-latest
     strategy:
